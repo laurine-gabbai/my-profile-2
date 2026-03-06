@@ -1,0 +1,96 @@
+body{
+	background-color: #FCFCFC;
+	color: rgb(50, 50, 50);
+	font-family: "Poppins", sans-serif;
+	font-size: 16px;
+	width: 700px;
+	margin: 10px auto;
+
+}
+h1,h2{
+	font-family:"Poppins", sans-serif; ;
+}
+h1{
+	color: #F4A712;
+	font-family: "Roboto", sans-serif;
+	font-size: 56px;
+}
+
+h2{
+	color:#EA562C;
+	font-family: Poppins, sans-serif;
+	font-size: 30px;
+	font font-weight: lighter;
+
+}
+
+a{
+	text-decoration: none;
+	color: #F4A712;
+	font-weight: bold;
+}
+a:hover {
+	color: #EA562C;
+}
+
+/*Custom design with class */
+
+.container: {
+    width: 700px;
+	margin: 40px auto;
+}
+	
+	@media (max-width: 760px) {
+		.container{
+			width: 400px;
+		}
+	}
+
+   @media (max-width: 500px) {
+   	.container:{
+   		width: 400px;
+   	}
+
+   }
+
+.card-white{
+background-color: white;
+padding: 40px;
+box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+border-radius: 4px;
+margin: 20px 0px;
+text-align: center;
+}
+
+.img-circle{
+	border-radius: 100px;
+}
+.btn-blue{
+	background-color: #F4A712;
+	color: white;
+	padding: 15px 20px;
+	border-radius: 4px ;
+}
+
+.btn-blue:hover {
+	background-color: black;
+	color: white;
+}
+
+.list-inline  {
+	list-style: none;
+	padding-left: 0px;
+}
+
+.list-inline li {
+	display: inline;
+	padding: 10px;
+}
+.list-inline i:hover {
+	font-size: 50px;
+	color: rgb(230, 230, 230);
+}
+
+#introduction p {
+	margin-bottom: 40px;
+}
